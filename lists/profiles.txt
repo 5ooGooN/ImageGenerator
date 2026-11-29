@@ -21,7 +21,7 @@
 불꽃정령 쿠키|FireSpirit.png|`10;`yb;`pb;`ib;`ab;`cj;`aj;`od;`op;`co;`baj;`gaj;`god;`s+aj;`r+aj;`j+aj;전용 축복;blank
 천년나무 쿠키|MillennialTree.png|`10;`yb;`pb;`ib;`ab;`cj;`aj;`od;`op;`co;`baj;`gaj;`god;`s+aj;`r+aj;`j+aj;전용 축복;blank
 브레이브 로드 쿠키|BraveLord.png|`10;`yb;`pb;`ib;`ab;`cj;`aj;`od;`op;`co;`baj;`gaj;`god;`s+aj;`r+aj;`j+aj;전용 축복;blank
-구겔후프맛 쿠키|Gugelhupf.png|`10;`yb;`pb;`ib;`ab;`cj;`aj;`od;`op;`co;`baj;`gaj;`god;`s+aj;`r+aj;`j+aj;테스트\n에요;blank
+구겔후프맛 쿠키|Gugelhupf.png|`10;`yb;`pb;`ib;`ab;`cj;`aj;`od;`op;`co;`baj;`gaj;`god;`s+aj;`r+aj;`j+aj;선물 배달 점수\n105,000점 추가;blank
 슬라이드맛 쿠키|Slide.png|`10;`yb;`pb;`ib;`ab;`cj;`aj;`od;`op;`co;`baj;`gaj;`god;`s+aj;`r+aj;`j+aj;전용 축복;blank
 점프맛 쿠키|Jump.png|`10;`yb;`pb;`ib;`ab;`cj;`aj;`od;`op;`co;`baj;`gaj;`god;`s+aj;`r+aj;`j+aj;전용 축복;blank
 말차맛 쿠키|Matcha.png|`10;`yb;`pb;`ib;`ab;`cj;`aj;`od;`op;`co;`baj;`gaj;`god;`s+aj;`r+aj;`j+aj;전용 축복;blank
@@ -179,7 +179,7 @@
 바게트맛 쿠키|Baguette.png|`10;`yb;`pb;`ib;`ab;`cj;`aj;`od;`op;`co;`baj;`gaj;`god;`s+aj;`r+aj;`j+aj;전용 축복;blank
 눈설탕맛 쿠키|SnowSugar.png|`10;`yb;`pb;`ib;`ab;`cj;`aj;`od;`op;`co;`baj;`gaj;`god;`s+aj;`r+aj;`j+aj;전용 축복;blank
 스트링젤리맛 쿠키|StringGummy.png|`10;`yb;`pb;`ib;`ab;`cj;`aj;`od;`op;`co;`baj;`gaj;`god;`s+aj;`r+aj;`j+aj;전용 축복;blank
-버터베어맛 쿠키|Butterbear.png|`10;`yb;`pb;`ib;`ab;`cj;`aj;`od;`op;`co;`baj;`gaj;`god;`s+aj;`r+aj;`j+aj;전용 축복;blank
+버터베어맛 쿠키|Butterbear.png|`10;`yb;`pb;`ib;`ab;`cj;`aj;`od;`op;`co;`baj;`gaj;`god;`s+aj;`r+aj;`j+aj;곰인형 선물 점수\n670,000점 추가;blank
 밤톨맛 쿠키|Chestnut.png|`10;`yb;`pb;`ib;`ab;`cj;`aj;`od;`op;`co;`baj;`gaj;`god;`s+aj;`r+aj;`j+aj;전용 축복;blank
 에그노그맛 쿠키|Eggnog.png|`10;`yb;`pb;`ib;`ab;`cj;`aj;`od;`op;`co;`baj;`gaj;`god;`s+aj;`r+aj;`j+aj;전용 축복;blank
 독버섯맛 쿠키|PoisonMushroom.png|`10;`yb;`pb;`ib;`ab;`cj;`aj;`od;`op;`co;`baj;`gaj;`god;`s+aj;`r+aj;`j+aj;전용 축복;blank
